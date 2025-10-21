@@ -37,11 +37,11 @@ void setup() {
 void loop() {
 
   //int maLectureKey = digitalRead( BROCHE_ATOM_FIL_BLANC );
-  int maLectureKey = myPbHub.analogRead( KEY_CHANNEL );
+  int maLectureLight = myPbHub.analogRead( KEY_CHANNEL );
   int maLectureAngle = myPbHub.analogRead( KEY_CHANNEL2 );
   int maLectureBouton = digitalRead( MON_BOUTON_ATOM );
 
-  monOsc.sendInt( "/bouton" , maLectureKey);
+  monOsc.sendInt( "/light" , maLectureLight);
   monOsc.sendInt( "/angle" , maLectureAngle);
   
 
